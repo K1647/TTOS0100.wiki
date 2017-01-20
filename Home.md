@@ -12,6 +12,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-* K1647 | K1647  
+* K1647 | jhauta  
 * Versionumero 0.0.1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
