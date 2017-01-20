@@ -14,4 +14,4 @@ Tämä on harjoitustyön etusivu
 
 * K1647 | K1647  
 * Versionumero 0.0.1
-* [Linkki vaatimusmäärittelyyn]()
+* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
