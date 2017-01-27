@@ -43,6 +43,11 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+* [Hyvä ja paha opiskelija](Hyvä ja paha opiskelija)
+* [Paha peikko](Paha peikko)
+* [Ohjaajat](Ohjaaja 1 ja 2)
+* [Koulutusvastaava](Koulutusvastaava)
+* [Vertainen](Vertainen)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
