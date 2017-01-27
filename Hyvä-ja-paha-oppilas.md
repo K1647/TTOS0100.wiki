@@ -1,8 +1,8 @@
-# Profiili X
+# Profiili oppilas
 
 Keksi näitä lisää!
 
-![](https://openclipart.org/image/300px/svg_to_png/22412/nicubunu-Emoticons-Question-face.png&disposition=attachment)
+![](https://c1.staticflickr.com/4/3085/2786778672_b9f521ce65.jpg)
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
