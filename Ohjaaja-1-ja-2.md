@@ -2,7 +2,7 @@
 
 Keksi näitä lisää!
 
-![](https://upload.wikimedia.org/wikipedia/commons/9/93/FEMA_-_41065_-_Mitigation_Outreach_Supervisor%5E%5E39,s_at_Store_Display.jpg | 500px)
+[[https://upload.wikimedia.org/wikipedia/commons/9/93/FEMA_-_41065_-_Mitigation_Outreach_Supervisor%5E%5E39,s_at_Store_Display.jpg | 500px]]
 
   * Mr Who
   * Who on 28 vuotias tradenomi. 
