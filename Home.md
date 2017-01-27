@@ -12,6 +12,10 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
+//TODO
+* Asiakaspolku
+* Asiakasprofiilien kirjoitus
+
 * K1647 | jhauta  
 * Versionumero 0.0.2
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
