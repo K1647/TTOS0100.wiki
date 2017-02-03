@@ -18,4 +18,4 @@ Tämä on harjoitustyön etusivu
 //
 * K1647 | jhauta  
 * Versionumero 0.0.2
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
