@@ -15,6 +15,7 @@ Tämä on harjoitustyön etusivu
 //TODO
 * Asiakaspolku
 * Asiakasprofiilien kirjoitus  
+* Käyttäjätapaus ja ominaisuus
 //
 * K1647 | jhauta  
 * Versionumero 0.0.2
