@@ -13,7 +13,7 @@ päästä korkeakoulusta läpi, ajattelee vain, että insinöörit saa naisia tu
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Mahdollinen opinnäytetyön tekijä.  
 
 ### Välineet ja vehkeet:
 
