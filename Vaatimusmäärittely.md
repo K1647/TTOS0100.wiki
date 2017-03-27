@@ -54,7 +54,7 @@ Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium dolor
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
 
 
-![](https://i.imgur.com/BMGzQOG.png)
+![](https://i.gyazo.com/ef20e992199178c8be614af5a74d070d.png)
 
 ## Asiakaspolku (Customer Journey)
 
