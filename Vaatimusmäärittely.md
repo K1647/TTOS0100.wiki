@@ -21,24 +21,20 @@
 
 ## Johdatus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Karo tilasi opiskelijoilta palvelun, joka helpottaisi ja sähköistäisi opinnäytetyön arvioinnin. Karo on itse toteuttanut sivut, missä arviointia on helpompi katselmoida, mutta ei kunnollista käyttöliittymää.
 
 
 ### Palvelukuvaus
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-
-### Vaatimusmäärittelytyön tilaaja
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-
-### Vaatimusmäärittelyn toimittaja
-
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija Meikäläinen on syöttänyt palveluun tilaajan antaman opinnäytetyön aiheen ja koulutusvastaava käy sen sielä, joko hyväksymässä tai muokkaamassa opinnäytetyön aihetta. Oppari eli opinnäytetyö etenee tästä eteenpäin ohjaaajille, ketkä valvovat ja ohjaavat opiskelijan etenemistä versioon 1.0. Kun oppari on valmis tulee arviointi osuus, missä tekijä antaa itsearvion, tekijän määrittelemä henkilö antaa vertaisarvion, opparin tilaaja antaa arvion ja molemmat ohjaajat antavat arvionsa. Arviot tallentaan, mistä ohjaajat sitten antavat palautetta tekijälle. Tämän jälkeen valmis oppari julkaistaan, ilmoitetaan tilaajalle loppuarviot ja opiskelija Meikäläinen saa tutkinnon AMK:sta. 
 
 ## Asiakastarina
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+1. ohjaajan asiakastarina
+
+Ohjaaja saa ilmoituksen, jossain sähköisessäpalvelussa koulutusvastaavalta, missä KV kertoo määrittämänsä opparin aiheen, tekijän, tilaajan ja ohjaajat. Ohjaaja merkkaa arviointijärjestelmään seuraavat tapaamisajat tekijän kanssa, jotta tekijä pääsee alkuun opparin kanssa. Tekijä ilmoittaa sovittuihin aikoihin palvelussa opparin etenemisestä tallentamalla sen sivuille mistä ohjaaja pääsee visuaalisesti näkemään sen etenemisen ja pystyy sen mukaan sopimaan seuraavia tapaamisia.
+
+Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioitavaksi, tekijä ilmoittaa ohjaajalle vertaisen kuka arvio työn ja ohjaaja lisää tämän järjestelmään. Ilmoitus valmiista työstä lähtee arvioitaville. Kun kaikki arviot on annettu, tulee ohjaajien vuoro antaa loppupalaute arvioiden ja omien mielipiteiden mukaan. Kun loppupalaute on käyty läpi, ohjaajat kuittaavat ja julkaisevat opparin. 
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
