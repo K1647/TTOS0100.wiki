@@ -10,7 +10,7 @@
 
 ### Ryhmä/segmentti:  
 
-Mahdollinen opinäytetyön arvioija.  
+Mahdollinen opinnäytetyön arvioija.  
 
 ### Välineet ja vehkeet:  
 
