@@ -1,23 +1,17 @@
-# Profiili X
-
-Keksi näitä lisää!
+# Profiili Koulutusvastaava
 
 ![](https://c1.staticflickr.com/8/7150/6697055189_f947d7a7a7_z.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Mr/Ms Leader 
+  * On 26-60 vuotias koulutusvastaavan tehtävissä. 
+  * Hän on kone, AMK:n, yliopiston ja monen muun koulun käynyt kaikki tietävä, joka vastaa opinnäytetyön toteutuksesta ja monesta muusta asiasta. Hän on täsmällinen, esimerkillinen, melkein kuin jumala. Hän työskentelee JAMK:ssa varmistaen, että opiskelijoista valmistuu insinöörejä. Hän asuu omakotitalossa ja vapaa-ajallaan tykkää tarkastella opinnäytetyö aiheita.  
+  * Arvo: huolettomista huoletoin
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Mahdollinen opiskelijan koulutusvastaava.
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon elektroniikkaa. Harrastusmielessä on tehnyt myös oman kirjan opinnäytetyö aiheista.
