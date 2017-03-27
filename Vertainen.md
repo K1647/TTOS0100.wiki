@@ -1,23 +1,17 @@
 # Profiili Vertainen
 
-Keksi näitä lisää!
-
 ![](https://c1.staticflickr.com/3/2268/1765952198_66d53f7d71_b.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Opiskelija Tosi Ystävä  
+  * On 24-50 vuotias opiskelija toveri.  
+  * Hän on opiskelija Meikäläisen luotettu kaveri, kuka arvio Meikäläisen opinnäytetyön rehellisesti arviointikriteerejä noudattaen. He ovat olleet samalla luokalla koulun alkamisesta asti ja ovat tulleet hyvin toimeen. Tosi Ystävä on keskiverto opiskelija joka ei ole saanut hylättyä mistään opintojaksostaa. Hän asuu solussa hyvin rauhallisissa oloissa. Hänen tulevaisuuden suunnitelmana on päästä töihin oman osaamisen suoviin hommiin.  
+  * Arvo: Rehti, periksiantamaton  
 
 
-### Ryhmä/segmentti:
+### Ryhmä/segmentti:  
 
-Mahdollinen asiakas
+Mahdollinen opinäytetyön arvioija.  
 
-### Välineet ja vehkeet:
+### Välineet ja vehkeet:  
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Kotona ja koulussa paljon elektroniikkaa joita hän voi käyttää hyödyksi. Harrastusmielessä on tehnyt myös joitain puhelin sovelluksia.
