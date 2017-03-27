@@ -4,20 +4,16 @@ Keksi näitä lisää!
 
 [[https://upload.wikimedia.org/wikipedia/commons/9/93/FEMA_-_41065_-_Mitigation_Outreach_Supervisor%5E%5E39,s_at_Store_Display.jpg|200px]]
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Mr/Ms Supervisors
+  * Ovat 26-60 vuotiaita pedagogeja. 
+  * Valmistuneet AMK:sta tai yliopistosta pedagogisten opintojen kanssa. Ovat ns. paimenia opiskelijalle joka suorittaa opinnäytetyötä, eli valvovat ja ohjaavat opiskelijaa oikeaan suuntaan työn kanssa varsinkin 1. ohjaaja. Järjestelmällisiä ja pitävät timelinet kurissa.
+  * Arvo: Vaikuttajat, ohjaajat
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Mahdolliset opiskelijan ohjaajat
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon elektroniikkaa. Harrastusmielessä on tehnyt myös joitain ohjeita nettiin opinnäytetyön tekemisestä.
