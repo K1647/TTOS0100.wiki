@@ -1,23 +1,17 @@
-# Profiili X
-
-Keksi näitä lisää!
+# Profiili Paha peikko
 
 ![](https://c1.staticflickr.com/1/48/132750728_8f0342f1ac_b.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
-
-  * Arvo: Uskalikot, vaikuttajat
+  * Mr NoLife
+  * On alatituntematon henkilö. 
+  * Hän valmistui muutama vuosi sitten JAMK:sta ja sai huonot arviot opparista, nyt hän haluaa pilata kaikkien opparien arviontiprosessin. Hän on kovan luokan hakkeri ja voi todennäköisesti muutaman kikkailun jälkeen soluttautua palveluun ja antaa opparin tekijöille tilaajan tai ohjaajien arvioit väärin ja varsin alhaisina.  
+  * Arvo: Oppareihin kyllästynyt
 
 
 ### Ryhmä/segmentti:
 
-Mahdollinen asiakas
+Mahdollinen uhka
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Töissä käytössä niukasto tietoteknisiä välineitä. Kotona elektroniikkaa joissa kovan luokan identiteettisuojaa ja muuta ettei hän jää kiinni. Harrastusmielessä on tehnyt myös joitain omia soluttautumisohjelmia.
