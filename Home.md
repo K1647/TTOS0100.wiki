@@ -4,19 +4,17 @@ Tämä on harjoitustyön etusivu
 
 
 
-# XXXX-palvelun vaatimusmäärittely
+# Karon arviointijärjestelmän vaatimusmäärittely
 
 
-![](http://res.hattrick.org/teamlogo/13/122/1220/1219063/1219063.jpg)
+![](https://wwcdn.weddingwire.com/wedding/3960001_3965000/3964587/thumbnails/400x400_1441052987389-90bc56f96504a01ffdd6196f9229783b.jpg)
 
 
 ### Tiedot
 
 //TODO
-* Asiakaspolku
-* Asiakasprofiilien kirjoitus  
 * Käyttäjätapaus ja ominaisuus  
 //
 * K1647 | jhauta  
-* Versionumero 0.0.2
+* Versionumero 0.3.2
 * [Linkki vaatimusmäärittelyyn](vaatimusmäärittely)
