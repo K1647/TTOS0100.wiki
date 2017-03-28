@@ -1,7 +1,5 @@
 # Profiili Ohjaajat
 
-Keksi näitä lisää!
-
 [[https://upload.wikimedia.org/wikipedia/commons/9/93/FEMA_-_41065_-_Mitigation_Outreach_Supervisor%5E%5E39,s_at_Store_Display.jpg|200px]]
 
   * Mr/Ms Supervisors
