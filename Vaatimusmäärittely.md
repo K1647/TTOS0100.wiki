@@ -54,6 +54,11 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 ![](https://i.imgur.com/eqamAD0.png)
 ### Yksilöpolku
 [Opiskelija](Yksilopolku-Opiskelija)
+
+## Käyttötapauksia
+### [Käyttötapaus: Työn etenimen arviointiin](Kayttotapaus1)
+### []()
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
