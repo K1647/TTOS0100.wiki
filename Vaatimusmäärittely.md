@@ -59,6 +59,12 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 ### [Käyttötapaus: Työn etenimen arviointiin](Kayttotapaus1)
 ### [TODO]()
 
+## Palvelu MockUp-prototyyppi
+
+![](https://i.gyazo.com/1229e7194ef60356edb7f11ae50d3a9e.png)
+
+[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_6if1XfAtkRTW2SsFKhClgMOSf9t0TJu1.1487320029565)  
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
@@ -143,13 +149,6 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-
-## Palvelu MockUp-prototyyppi
-
-![](https://i.gyazo.com/1229e7194ef60356edb7f11ae50d3a9e.png)
-
-[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_6if1XfAtkRTW2SsFKhClgMOSf9t0TJu1.1487320029565)  
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
