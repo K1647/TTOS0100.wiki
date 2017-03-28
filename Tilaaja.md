@@ -2,16 +2,16 @@
 
 [[https://cdn.pixabay.com/photo/2013/07/12/13/23/rich-146956_960_720.png]]
 
-  * Mr/Ms Supervisors
-  * Ovat 26-60 vuotiaita pedagogeja. 
-  * Valmistuneet AMK:sta tai yliopistosta pedagogisten opintojen kanssa. Ovat ns. paimenia opiskelijalle joka suorittaa opinnäytetyötä, eli valvovat ja ohjaavat opiskelijaa oikeaan suuntaan työn kanssa varsinkin 1. ohjaaja. Järjestelmällisiä ja pitävät timelinet kurissa.
-  * Arvo: Vaikuttajat, ohjaajat
+  * Mr/Ms Burns
+  * On 40-60 vuotias monitaituri. 
+  * Valmistunut monesta koulusta ja pääkoulutukseltaan liiketalouden asiantuntija, sivuaineena on toiminut tieto- ja viestintätekniikka. Pyörittää Suomen suurinta teknologian firmaa Apsung Oy:ta ja monet opinnäytetyöt edistävät tämän firman bisenstä. Työllistää monta juuri valmistunutta insinööriä isoilla projekteilla eli toimii IT-alan tulevaisuutena Suomessaaa. 
+  * Arvo: Vaikuttajat, johtaja
 
 
 ### Ryhmä/segmentti:
 
-Mahdolliset opiskelijan ohjaajat
+Mahdolliset opinnäytetyön tilaaja
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon elektroniikkaa. Harrastusmielessä on tehnyt myös joitain ohjeita nettiin opinnäytetyön tekemisestä.
+"Vempaimia, laitteit, nippeleitä ja nappeleita enemmän kuin laki sallii". 
