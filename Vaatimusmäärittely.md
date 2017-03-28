@@ -30,7 +30,11 @@ Opiskelija Meikäläinen on syöttänyt palveluun tilaajan antaman opinnäytety�
 
 ## Asiakastarina
 
-### [1. Ohjaajan asiakastarina](Asiakastarina)
+### 1. Ohjaajan asiakastarina
+
+Ohjaaja saa ilmoituksen, jossain sähköisessäpalvelussa koulutusvastaavalta, missä KV kertoo määrittämänsä opparin aiheen, tekijän, tilaajan ja ohjaajat. Ohjaaja merkkaa arviointijärjestelmään seuraavat tapaamisajat tekijän kanssa, jotta tekijä pääsee alkuun opparin kanssa. Tekijä ilmoittaa sovittuihin aikoihin palvelussa opparin etenemisestä tallentamalla sen sivuille mistä ohjaaja pääsee visuaalisesti näkemään sen etenemisen ja pystyy sen mukaan sopimaan seuraavia tapaamisia.
+
+Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioitavaksi, tekijä ilmoittaa ohjaajalle vertaisen kuka arvio työn ja ohjaaja lisää tämän järjestelmään. Ilmoitus valmiista työstä lähtee arvioitaville. Kun kaikki arviot on annettu, tulee ohjaajien vuoro antaa loppupalaute arvioiden ja omien mielipiteiden mukaan. Kun loppupalaute on käyty läpi, ohjaajat kuittaavat ja julkaisevat opparin. 
 
 ## Profiilit
 
