@@ -63,7 +63,7 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 
 ![](https://i.gyazo.com/1229e7194ef60356edb7f11ae50d3a9e.png)
 
-[Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_6if1XfAtkRTW2SsFKhClgMOSf9t0TJu1.1487320029565)  
+### [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_6if1XfAtkRTW2SsFKhClgMOSf9t0TJu1.1487320029565)  
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
