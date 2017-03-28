@@ -36,9 +36,9 @@ Ohjaaja saa ilmoituksen, jossain sähköisessäpalvelussa koulutusvastaavalta, m
 
 Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioitavaksi, tekijä ilmoittaa ohjaajalle vertaisen kuka arvio työn ja ohjaaja lisää tämän järjestelmään. Ilmoitus valmiista työstä lähtee arvioitaville. Kun kaikki arviot on annettu, tulee ohjaajien vuoro antaa loppupalaute arvioiden ja omien mielipiteiden mukaan. Kun loppupalaute on käyty läpi, ohjaajat kuittaavat ja julkaisevat opparin. 
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Profiilit
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+* [Tilaaja](Tilaaja)
 * [Hyvä ja paha oppilas](Hyvä-ja-paha-oppilas)
 * [Paha peikko](Paha-peikko)
 * [Ohjaajat](Ohjaaja-1-ja-2)
