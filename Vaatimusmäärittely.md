@@ -147,6 +147,8 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ## Palvelu MockUp-prototyyppi
 
+![](https://i.gyazo.com/1229e7194ef60356edb7f11ae50d3a9e.png)
+
 [Linkki prototyyppiin](https://www.fluidui.com/editor/live/preview/p_6if1XfAtkRTW2SsFKhClgMOSf9t0TJu1.1487320029565)  
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
