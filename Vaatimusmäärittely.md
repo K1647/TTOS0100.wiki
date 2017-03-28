@@ -45,21 +45,15 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 * [Koulutusvastaava](Koulutusvastaava)
 * [Vertainen](Vertainen)
 
-## Sidosryhmäkuva (Stakeholder map)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-
+## Sidosryhmäkuva
 
 ![](https://i.gyazo.com/ef20e992199178c8be614af5a74d070d.png)
 
-## Asiakaspolku (Customer Journey)
-
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
-
-
+## Asiakaspolku 
+### Kokonaiskuva
 ![](https://i.imgur.com/eqamAD0.png)
-
-
+### Yksilöpolku
+[Opiskelija](Yksilopolku-Opiskelija)
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, 
