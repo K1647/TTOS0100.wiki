@@ -56,8 +56,8 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 [Opiskelija](Yksilopolku-Opiskelija)
 
 ## Käyttötapauksia
-### [Käyttötapaus: Työn etenimen arviointiin](Kayttotapaus1)
-### [TODO]()
+### [Käyttötapaus 1: Työn etenimen arviointiin](Kayttotapaus1)
+### [Käyttötapaus 2: Palveluun kirjautuminen](Kayttotapaus2)
 
 ## Palvelu MockUp-prototyyppi
 
