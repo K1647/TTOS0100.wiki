@@ -39,8 +39,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](testitapaus1)  | Use Case 1  | Joona Hautamäki |
-| [Testitapaus 2](testitapaus2)  | Vaatimus 1 | Joona Hautamäki |
-| [Testitapaus 3](testitapaus3)  | Vaatimus 2 | Joona Hautamäki |
+| [Testitapaus 2](testitapaus2)  | [OMIQ001](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia) | Joona Hautamäki |
+| [Testitapaus 3](testitapaus3)  | [OMIQ002](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia) | Joona Hautamäki |
 
 
 ###  Aikataulu
