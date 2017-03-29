@@ -13,7 +13,7 @@
 Palveluun ei voi ladata muuta kuin erikseen ilmoitettuja tiedostoja
 
 ### Lähde testille
-Testi suunniteltu OMIQ002:lle
+Testi suunniteltu [OMIQ002](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia):lle
 * palveluun ei voi ladata kuin tietyn muotoisia tiedostoja, jotta ei voi huijata edistymistä
 
 ### Alkutilanne (Pre-state): 
