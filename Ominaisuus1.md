@@ -39,8 +39,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
 | [Testitapaus 1](testitapaus1)  | Use Case 1  | Joona Hautamäki |
-| [Testitapaus 2](testitapaus2)  |  | Joona Hautamäki |
-| [Testitapaus 3](testitapaus3)  | Use Case 2 | Joona Hautamäki |
+| [Testitapaus 2](testitapaus2)  | Vaatimus 1 | Joona Hautamäki |
+| [Testitapaus 3](testitapaus3)  | Vaatimus 2 | Joona Hautamäki |
 
 
 ###  Aikataulu
