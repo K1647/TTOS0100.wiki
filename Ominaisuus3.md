@@ -29,7 +29,7 @@
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 5](testitapaus5)  | Vaatimus 4  | Joona Hautamäki |
+| [Testitapaus 5](testitapaus5)  | [KAYQ001](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia)  | Joona Hautamäki |
 
 
 
