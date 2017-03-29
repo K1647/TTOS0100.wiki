@@ -13,7 +13,7 @@
 Suorituksia ei voi merkata ennen kuin opinnäytetyö on ladattu palveluun
 
 ### Lähde testille
-Testi suunniteltu [vaatimus 1:lle](https://github.com/K1647/TTOS0100/wiki/vaatimus1)
+Testi suunniteltu vaatimus 1:lle
 * suorituksia ei voi merkataa ilman opinnäytetyö, jotta ei voi huijata edistymistä
 
 ### Alkutilanne (Pre-state): 
