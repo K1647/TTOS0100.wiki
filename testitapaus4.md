@@ -13,7 +13,7 @@
 Arvioita ei voi merkata ennen kuin työ on merkattu täysin valmiiksi
 
 ### Lähde testille
-Testi suunniteltu OMIQ003:lle
+Testi suunniteltu [OMIQ003](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia):lle
 * arvioita ei voi merkata ilman työn valmis statusta, jotta ei voi huijata työn edistymistä
 
 ### Alkutilanne (Pre-state): 
