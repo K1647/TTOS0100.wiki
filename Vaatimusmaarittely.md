@@ -87,40 +87,40 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ006 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ007 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ009 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| OMIQ001 | Suorituksia ei voi merkata ennen kuin opinnäytetyö on ladattu palveluun | Ominaisuudet | Joona Hautamäki | 
+| OMIQ002 | Palveluun ei voi ladata muita kuin erikseen ilmoitettuja tiedostoja | Ominaisuudet | Joona Hautamäki | 
+| OMIQ003 | Arvioita ei voi merkata ennen kuin työ on merkattu täysin valmiiksi | Ominaisuudet | Joona Hautamäki | 
+| OMIQ004 | Palveluun ei voi ladata liian montaa tai yhtä isoa tiedosta kerralla | Ominaisuudet | Joona Hautamäki |
+| OMIQ005 | Palvelu lähettää ilmoituksia muutoksista | Ominaisuudet | Joona Hautamäki |
+| OMIQ006 | Käyttäjä voi vaihtaa myöhemmin salasanaa | Ominaisuudet | Joona Hautamäki |  
+| KAYQ001 | Aikatauluun vain ohjaaja pääsee lisäämään/muokkaamaan päivämääriä. | Käyttöoikeudet | Joona Hautamäki | 
+| KAYQ002 | Vain ohjaaja voi merkitä työn täysin valmiiksi | Käyttöoikeudet | Joona Hautamäki | 
+| KAYQ003 | Koulutusvastaavalla ja työn tilaajalla oikeus nähdä kesken eräisen työn edistymistila | Käyttöoikeudet | Joona Hautamäki | 
+| KAYQ004 | Kaikilla arvioijilla vain lukuoikeus työhön arviointi vaiheessa | Käyttöoikeudet | Joona Hautamäki | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements) 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
+| MVQ001 | Palvelua pystyä käyttää mobiililaitteella | Muut vaatimukset | Joona Hautamäki | 
+| MVQ002 | Palvelun tulee toimia suomeksi, venäjäksi, englanniksi ja ruotsiksi | Muut vaatimukset | Joona Hautamäki | 
+| MVQ003 | Palvelun tulee toimi koulun verkon ulkopuolella | Muut vaatimukset | Joona Hautamäki |
+| MVQ004 | Palvelun pitää toimia kaikilla selaimilla | Muut vaatimukset | Joona Hautamäki |
+| MVQ005 | Käyttäjän tiedon muuttaminen/lisääminen pitää näkyä muille oikeutetuille 60 sekunnin sisällä | Muut vaatimukset | Joona Hautamäki |
 
 ### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| SUQ001 | Palvelun tulee kestää rasitusta n. 200 samanaikaista käyttäjää | Suorituskyky | Joona Hautamäki | 
+| SUQ002 | Palvelu ei saa hidastua samanaikaisista palveluun ladattavista tiedostoista eri käyttäjiltä | Suorituskyky | Joona Hautamäki | 
 
 ### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| TIQ001 | Palvelun tulee toimia suojatulla yhteydellä (HTTPS) | Tietoturva | Joona Hautamäki | 
+| TIQ002 | Palvelun ohjelman ja tietokannan välilen yhteys pitää suojata hyvin | Tietoturva | Joona Hautamäki | 
 
 
 *Lähteet*
