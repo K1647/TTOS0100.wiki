@@ -8,9 +8,6 @@ Tämä on harjoitustyön etusivu
 
 ### Tiedot
 
-//TODO
-* Käyttäjätapaus ja ominaisuus  
-//
 * K1647 | jhauta  
-* Versionumero 0.3.2
+* Versionumero 0.9.0
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
