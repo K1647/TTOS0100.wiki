@@ -13,7 +13,7 @@
 Suorituksia ei voi merkata ennen kuin opinnäytetyö on ladattu palveluun
 
 ### Lähde testille
-Testi suunniteltu OMIQ001:lle
+Testi suunniteltu [OMIQ001](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia):lle
 * suorituksia ei voi merkataa ilman opinnäytetyö, jotta ei voi huijata edistymistä
 
 ### Alkutilanne (Pre-state): 
