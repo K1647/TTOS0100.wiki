@@ -9,15 +9,13 @@
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K1647/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/K1647/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/K1647/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
+* [Käyttötapauksia](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#k%C3%A4ytt%C3%B6tapauksia)
 * [Palvelu MockUp](https://github.com/K1647/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely#palvelu-mockup-prototyyppi)
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
-* [Testaus ja laadunvarmistus]()
-* [Lähteet]()
+* [Touchpoint](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#touchpointi)
+* [Tärkeimmät ominaisuudet](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
+* [Testitapaukset](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#testitapaukset)
+* [Yleiset toiminnalliset vaatimukset](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia)
+* [Yleiset ei-toiminnalliset vaatimukset](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 
 ## Johdatus
 
