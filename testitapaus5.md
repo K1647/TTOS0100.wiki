@@ -13,7 +13,7 @@
 Aikatauluun vain ohjaaja pääsee lisäämään/muokkaamaan päivämääriä.
 
 ### Lähde testille
-Testi suunniteltu vaatimus 4:lle
+Testi suunniteltu [KAYQ001](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia):lle
 * Vain ohjaaja voi lisätä/muokata aikataulua, lisätä/muokata päivämääriä
 
 ### Alkutilanne (Pre-state): 
