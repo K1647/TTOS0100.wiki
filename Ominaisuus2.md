@@ -35,7 +35,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 | Testi  | Testin lähde  | Kuka vastaa  |
 |:-: | :-:|:-:|
-| [Testitapaus 4](testitapaus4)  | Vaatimus 3  | Joona Hautamäki |
+| [Testitapaus 4](testitapaus4)  | [OMIQ003](https://github.com/K1647/TTOS0100/wiki/Vaatimusmaarittely#tuotteen-yleisi%C3%A4-toiminnallisia-vaatimuksia)  | Joona Hautamäki |
 
 
 
