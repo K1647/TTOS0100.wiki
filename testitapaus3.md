@@ -13,7 +13,7 @@
 Palveluun ei voi ladata muuta kuin erikseen ilmoitettuja tiedostoja
 
 ### Lähde testille
-Testi suunniteltu vaatimus 2:lle
+Testi suunniteltu OMIQ002:lle
 * palveluun ei voi ladata kuin tietyn muotoisia tiedostoja, jotta ei voi huijata edistymistä
 
 ### Alkutilanne (Pre-state): 
