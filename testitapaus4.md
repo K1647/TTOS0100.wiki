@@ -13,7 +13,7 @@
 Arvioita ei voi merkata ennen kuin työ on merkattu täysin valmiiksi
 
 ### Lähde testille
-Testi suunniteltu vaatimus 3:lle
+Testi suunniteltu OMIQ003:lle
 * arvioita ei voi merkata ilman työn valmis statusta, jotta ei voi huijata työn edistymistä
 
 ### Alkutilanne (Pre-state): 
