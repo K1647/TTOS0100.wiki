@@ -83,8 +83,7 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 | [TETA004](https://github.com/K1647/TTOS0100/wiki/testitapaus4) | Valmis status testi |
 | [TETA005](https://github.com/K1647/TTOS0100/wiki/testitapaus5) | Aikataulu testi |
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
+## Tuotteen yleisiä toiminnallisia vaatimuksia
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
@@ -93,70 +92,35 @@ Kun tekijä ja ohjaaja ovat samaa mieltä siitä, että oppari valmiina arvioita
 | GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 | GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
+| GENREQ006 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ007 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ008 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ009 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| GENREQ010 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements) 
 
-### Suorituskyky? (Performance)
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
+| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa |
+
+### Suorituskyky (Performance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 | REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
 
-### Luotettavuus?
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-
-
-### Tietoturva?
+### Tietoturva
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 *Lähteet*
