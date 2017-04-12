@@ -9,5 +9,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K1647 | jhauta  
-* Versionumero 0.9.0
+* Versionumero 1.0.0
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
